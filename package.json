@@ -1,0 +1,16 @@
+{
+  "name": "agent-tool-image-annotator",
+  "version": "1.2.0-cjk.1",
+  "private": true,
+  "description": "Standalone CLI for annotating screenshots. Vendored from image-annotator-mcp v1.2.0 with CJK text-width fixes; MCP server removed.",
+  "license": "MIT",
+  "bin": {
+    "annotate-shot": "./bin/annotate-shot.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "sharp": "0.34.5"
+  }
+}
